@@ -237,4 +237,7 @@ RUN nginx -t
 
 EXPOSE 4000/tcp 4001/tcp 3000/tcp
 
+# Use a character wildcard to allow this to fail
+COPY config.yam[l] /app/
+
 ENTRYPOINT ["/app/docker-entrypoint.sh"]
