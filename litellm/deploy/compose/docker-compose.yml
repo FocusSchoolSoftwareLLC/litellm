@@ -32,10 +32,10 @@ services:
     # volumes:
     #   - ./config.yaml:/app/config.yaml:ro
     environment:
-      LITELLM_MASTER_KEY: ${LITELLM_MASTER_KEY:?set it in .env, see the header of this file}
+      # LITELLM_MASTER_KEY: ${LITELLM_MASTER_KEY:?set it in .env, see the header of this file}
       LITELLM_MIGRATION_DIR: /tmp/litellm-migrations
-      DATABASE_URL: postgresql://llmproxy:dbpassword9090@db:5432/litellm
-      STORE_MODEL_IN_DB: "True"
+      # DATABASE_URL: postgresql://llmproxy:dbpassword9090@db:5432/litellm
+      # STORE_MODEL_IN_DB: "True"
     env_file:
       - path: ${LITELLM_ENV_FILE:-../../../.env}
         required: false
